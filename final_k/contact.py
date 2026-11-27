@@ -51,7 +51,7 @@
 
 
 import streamlit as st
-import cx_Oracle
+# import cx_Oracle
 
 # Oracle DB connection
 dsn = cx_Oracle.makedsn("127.0.0.1", port=1521, sid="XE")  

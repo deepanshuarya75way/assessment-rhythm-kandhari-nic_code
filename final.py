@@ -6,28 +6,28 @@ if "is_authenticated" not in st.session_state:
 
 
 home_page = st.Page(
-    "final_k\home.py",
+    "final_k/home.py",
     title="Home",
     # icon=":material/account_circle:",
     default=True,
 )
 about_page = st.Page(
-    "final_k\About.py",
+    "final_k/About.py",
     title="About Us",
     # icon=":material/bar_chart:",
 )
 contact_page = st.Page(
-    "final_k\contact.py",
+    "final_k/contact.py",
     title="Contact",
     # icon=":material/smart_toy:",
 )
 login_page = st.Page(
-    "final_k\login.py",
+    "final_k/login.py",
     title="Login/Register",
     # icon=":material/smart_toy:",
 )
 info_page = st.Page(
-    "final_k\\NCI.py",
+    "final_k//NCI.py",
     title="NIC Codes Info",
 )
 

@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#1E3A8A"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#EEF2F9"
+textColor = "#0F172A"
+
+[client]
+# Hide the "Deploy" button and developer menu items
+toolbarMode = "minimal"
